@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<extension type="module" client="administrator" method="upgrade">
+    <name>mod_joomla2webdav_status</name>
+    <author>Christian Quecke</author>
+    <version>0.1.0</version>
+    <description>Joomla2WebDAV dashboard backup status module</description>
+    <files>
+        <filename module="mod_joomla2webdav_status">mod_joomla2webdav_status.php</filename>
+    </files>
+</extension>

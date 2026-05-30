@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<extension type="component" version="5.0" method="upgrade">
+    <name>com_joomla2webdav</name>
+    <author>Christian Quecke</author>
+    <version>0.5.0</version>
+    <description>Joomla backups via WebDAV</description>
+
+    <files folder="site">
+        <filename>joomla2webdav.php</filename>
+    </files>
+
+    <administration>
+        <menu>Joomla2WebDAV</menu>
+        <files folder="admin">
+            <filename>joomla2webdav.php</filename>
+            <folder>services</folder>
+            <folder>tmpl</folder>
+        </files>
+    </administration>
+</extension>
