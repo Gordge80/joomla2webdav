@@ -6,7 +6,9 @@ It is designed for shared hosting environments where SSH or shell access is not 
 
 > Early beta: please test restore procedures before relying on this as your only production backup.
 
-## Features
+---
+
+# Features
 
 - Joomla database dump
 - Joomla file backup
@@ -15,30 +17,42 @@ It is designed for shared hosting environments where SSH or shell access is not 
 - Manual backup start
 - External cron-based scheduled backups
 - Retention cleanup
-- Admin dashboard status module
+- Administrator dashboard status module
 - Green/red backup health indicator
 - Manual restore concept
 
-## Included packages
+---
 
-This repository contains two Joomla install packages:
+# Screenshots
+
+## Component configuration
+
+![Component configuration](assets/screenshots/config_1.png)
+
+---
+
+## Backup progress and cron configuration
+
+![Backup progress and cron configuration](assets/screenshots/cron_status.png)
+
+---
+
+## Dashboard backup status module
+
+![Dashboard backup status module](assets/screenshots/status.png)
+
+---
+
+# Included packages
 
 | Package | Description |
 |---|---|
 | `dist/com_joomla2webdav-v0.5.0.zip` | Main Joomla backup component |
 | `dist/mod_joomla2webdav_status-v0.1.0.zip` | Administrator dashboard status module |
 
-## Screenshots
+---
 
-### Joomla dashboard
-
-![Joomla dashboard](assets/screenshots/joomla-dashboard.png)
-
-### Cron job example
-
-![Cron job example](assets/screenshots/cronjob-example.png)
-
-## Requirements
+# Requirements
 
 - Joomla 5 or Joomla 6
 - PHP cURL
@@ -47,11 +61,13 @@ This repository contains two Joomla install packages:
 
 Tested with:
 
-- Joomla 6.1.0
+- Joomla 6.1.1
 - Hetzner Storage Box via WebDAV
 - ALL-INKL shared hosting
 
-## Installation
+---
+
+# Installation
 
 1. Download the ZIP packages from the `dist/` folder or from a GitHub release.
 2. Install the component:
@@ -60,7 +76,7 @@ Tested with:
    - `mod_joomla2webdav_status-v0.1.0.zip`
 4. Open the Joomla administrator backend.
 5. Go to **Components → Joomla2WebDAV**.
-6. Configure WebDAV access:
+6. Configure:
    - WebDAV URL
    - Username
    - Password
@@ -72,7 +88,9 @@ Tested with:
 8. Test the WebDAV connection.
 9. Start a manual backup once.
 
-## External cron setup
+---
+
+# External cron setup
 
 The component shows an external cron URL in the Joomla backend.
 
@@ -86,7 +104,9 @@ https://example.com/index.php?option=com_joomla2webdav&cron_token=YOUR_TOKEN
 
 The extension decides internally whether a backup is due.
 
-## Backup status module
+---
+
+# Backup status module
 
 The optional admin module displays the latest successful backup status:
 
@@ -101,7 +121,9 @@ System → Administrator Modules
 
 Choose a dashboard/control-panel position depending on your Joomla template.
 
-## Restore
+---
+
+# Restore
 
 Restore is intentionally manual.
 
@@ -115,32 +137,28 @@ Recommended restore workflow:
 
 There is currently no built-in restore UI.
 
-## Project structure
+---
 
-```text
-component/com_joomla2webdav/        Main Joomla component source
-modules/mod_joomla2webdav_status/  Admin dashboard status module source
-dist/                              Installable Joomla ZIP packages
-assets/screenshots/                Screenshots for README and releases
-```
-
-## Security notes
+# Security notes
 
 - The cron endpoint is protected by a generated token.
 - Do not share your cron URL publicly.
 - WebDAV credentials are currently stored in the component configuration file.
 - Use HTTPS for WebDAV connections.
 
-## Roadmap
+---
+
+# Roadmap
 
 - Better Joomla-native MVC structure
 - Language files
 - More exclude options
 - Improved log history
-- Better dashboard module placement documentation
-- Optional email notification
-- More restore documentation
+- Optional email notifications
+- Restore helper workflow
 
-## License
+---
+
+# License
 
 GPL-2.0-or-later
